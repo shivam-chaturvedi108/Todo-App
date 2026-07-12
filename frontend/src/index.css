@@ -1,0 +1,102 @@
+:root {
+  --bg-color: #0F172A;
+  --card-color: #1E293B;
+  --primary-color: #3B82F6;
+  --success-color: #22C55E;
+  --warning-color: #F59E0B;
+  --danger-color: #EF4444;
+  --text-color: #FFFFFF;
+}
+
+body {
+  background-color: var(--bg-color) !important;
+  color: var(--text-color) !important;
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Overriding some bootstrap defaults to match the theme */
+.card {
+  background-color: var(--card-color) !important;
+  color: var(--text-color) !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.form-control, .form-select {
+  background-color: rgba(255,255,255,0.05) !important;
+  border: 1px solid rgba(255,255,255,0.2) !important;
+  color: var(--text-color) !important;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: rgba(255,255,255,0.1) !important;
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25) !important;
+  color: var(--text-color) !important;
+}
+
+.form-control::placeholder {
+  color: rgba(255,255,255,0.5) !important;
+}
+
+/* Modal styling */
+.modal-content {
+  background-color: var(--card-color) !important;
+  color: var(--text-color) !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+}
+.modal-header {
+  border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+}
+.modal-footer {
+  border-top: 1px solid rgba(255,255,255,0.1) !important;
+}
+.btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* List group styling */
+.list-group-item {
+  background-color: var(--card-color) !important;
+  color: var(--text-color) !important;
+  border-color: rgba(255,255,255,0.1) !important;
+}
+
+/* Toast styling */
+.toast {
+  background-color: var(--card-color) !important;
+  color: var(--text-color) !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+}
+.toast-header {
+  background-color: rgba(0,0,0,0.2) !important;
+  color: var(--text-color) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+/* Button overrides for a more modern look */
+.btn {
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+}
+
+.btn-primary { background-color: var(--primary-color) !important; border-color: var(--primary-color) !important; }
+.btn-success { background-color: var(--success-color) !important; border-color: var(--success-color) !important; }
+.btn-warning { background-color: var(--warning-color) !important; border-color: var(--warning-color) !important; color: #000 !important; }
+.btn-danger { background-color: var(--danger-color) !important; border-color: var(--danger-color) !important; }
+
+/* Badges */
+.badge {
+  border-radius: 6px !important;
+  font-weight: 500 !important;
+  padding: 0.35em 0.65em !important;
+}
+
+/* Utilities */
+.text-muted {
+  color: rgba(255,255,255,0.6) !important;
+}
